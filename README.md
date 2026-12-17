@@ -38,4 +38,4 @@ Aplicația utilizează o arhitectură stratificată pe 3 niveluri, separând int
 ## Prototip Interactiv (Figma — JoJo Library)
 
 * **Prototip interactiv online:** [Deschide Librăria JoJo în Figma făcută din memorie](https://www.figma.com/design/v9ZPDkCduhZQs28rCcmic4/JoJo-Library-din-memorie?node-id=0-1&t=NLjiKtbS8cg99bnd-1)
-* **Export static PDF:** [`prototype/prototip-arhiva-speedwagon.pdf`](prototype/prototip-arhiva-speedwagon.pdf)
+* **Export static PDF:** [`prototype/prototip-arhiva-speedwagon.pdf`](prototype/JoJo-Library-din-memorie.pdf)
