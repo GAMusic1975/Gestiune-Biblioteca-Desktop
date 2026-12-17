@@ -1,4 +1,4 @@
-# JoJo Library — Arhiva Speedwagon (`Gestiune-Biblioteca-Desktop`)
+# JoJo Library — Arhiva Speedwagon (`Gestiune-Biblioteca-Desktop1`)
 
 Aplicație desktop destinată evidenței fondului de carte, căutării și filtrării rapide a volumelor, precum și gestionării operațiunilor de împrumut și retur într-o bibliotecă.
 
